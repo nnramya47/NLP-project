@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+tensorflow == 2.13.0
+ipykernel
+requests
+tqdm
+pillow
+streamlit
+uvicorn
+fastapi
+nltk
+seaborn
+scikit-learn
